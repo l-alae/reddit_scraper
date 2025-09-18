@@ -1,0 +1,266 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 2rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.App-header p {
+  margin: 0.5rem 0 0 0;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Stats Section */
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  min-width: 120px;
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 2rem;
+  color: #2a5298;
+}
+
+.stat-card p {
+  margin: 0.5rem 0 0 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.category-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.category-buttons button {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #2a5298;
+  background: white;
+  color: #2a5298;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.category-buttons button:hover,
+.category-buttons button.active {
+  background: #2a5298;
+  color: white;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-form input {
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  width: 250px;
+  font-size: 1rem;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: #2a5298;
+}
+
+.search-form button {
+  padding: 0.75rem 1rem;
+  border: none;
+  background: #2a5298;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Posts */
+.posts-container {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.post-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.post-header {
+  margin-bottom: 1rem;
+}
+
+.post-title {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.spoiler-tag {
+  background: #ff4444;
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.post-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+  flex-wrap: wrap;
+}
+
+.author {
+  font-weight: 600;
+  color: #2a5298;
+}
+
+.flair {
+  background: #f0f0f0;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.post-content {
+  margin: 1rem 0;
+  line-height: 1.6;
+  color: #444;
+}
+
+.post-stats {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.post-stats span {
+  background: #f8f9fa;
+  padding: 0.3rem 0.6rem;
+  border-radius: 15px;
+  color: #555;
+}
+
+.upvotes { background: #e8f5e8 !important; }
+.score { background: #fff3cd !important; }
+.comments { background: #e7f3ff !important; }
+.category { 
+  background: #2a5298 !important; 
+  color: white !important;
+  font-weight: 600;
+}
+
+.post-actions {
+  margin-top: 1rem;
+}
+
+.view-reddit {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #ff4500;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.view-reddit:hover {
+  background: #e03d00;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.no-posts {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .category-buttons {
+    justify-content: center;
+  }
+  
+  .search-form {
+    justify-content: center;
+  }
+  
+  .search-form input {
+    width: 200px;
+  }
+  
+  .stats-section {
+    flex-wrap: wrap;
+  }
+  
+  .post-meta, .post-stats {
+    font-size: 0.8rem;
+  }
+}
