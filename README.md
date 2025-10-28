@@ -52,7 +52,7 @@ op_project/
 
 ### 1. Clone and Setup
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/l-alae/reddit_scraper.git
 cd op_project
 ```
 
